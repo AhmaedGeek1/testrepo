@@ -1,0 +1,370 @@
+Parfait, on passe sur un niveau “emploi réel”. Je vais te donner :
+
+1. 📅 **Planning mois 4 → 12 ultra détaillé**
+2. 🛡️ **Plan spécial SOC (objectif emploi rapide)**
+
+L’idée : te rendre **opérationnel SOC junior + prêt entretien + portfolio solide**.
+
+---
+
+# 🚀 PARTIE 1 — MOIS 4 → 12 (PLAN ULTRA DÉTAILLÉ)
+
+## 🎯 Objectif global
+
+À la fin tu dois savoir :
+
+* analyser des logs (Linux + Windows)
+* détecter des attaques
+* utiliser un SIEM
+* comprendre réseau + incidents
+* coder des scripts Python sécurité
+* être prêt pour SOC / IT Security junior
+
+---
+
+# 🧱 MOIS 4 — Linux avancé + logs + base SOC
+
+## 🐧 Linux avancé (Ubuntu)
+
+* systemd (services)
+* journalctl (logs)
+* cron jobs
+* permissions avancées
+* monitoring système
+
+## 📜 Logs
+
+* /var/log/auth.log
+* /var/log/syslog
+* logs SSH
+
+## 🐍 Python sécurité
+
+* parsing fichiers logs
+* regex avancé
+
+## 💻 PROJET MOIS 4
+
+🔹 **Log Analyzer v1**
+
+* détecte :
+
+  * échecs SSH
+  * IP suspectes
+* affiche résumé
+
+---
+
+# 🧱 MOIS 5 — Réseaux + attaques + Wireshark
+
+## 🌐 Réseaux
+
+* TCP handshake
+* DNS attack basics
+* ARP spoofing (théorie)
+
+## 🧪 Outils
+
+* Wireshark
+* ping / netstat / ss
+
+## 🐍 Python
+
+* sockets réseau
+* requests HTTP
+
+## 💻 PROJET MOIS 5
+
+🔹 **Network Monitor**
+
+* capture connexions actives
+* affiche IP + ports
+
+---
+
+# 🧱 MOIS 6 — Sécurité web + Burp + OWASP
+
+## 🌍 Web sécurité
+
+* cookies
+* sessions
+* auth
+* OWASP Top 10
+
+## 🧪 Outils
+
+* Burp Suite Community Edition
+
+## 💻 PROJET MOIS 6
+
+🔹 **Web Security Checker**
+
+* check headers HTTP
+* détecte mauvaises configs
+
+---
+
+# 🧱 MOIS 7 — SOC basics (détection d’attaques)
+
+## 🛡️ SOC introduction
+
+* brute force
+* phishing
+* malware basics
+* alerting
+
+## 🧪 Outils
+
+* Wazuh
+
+## 💻 PROJET MOIS 7
+
+🔹 **Brute Force Detector**
+
+* analyse logs SSH
+* détecte IP attaquantes
+
+---
+
+# 🧱 MOIS 8 — SIEM + analyse sécurité
+
+## 🧠 SOC skills
+
+* alertes
+* investigation
+* triage
+
+## 🧪 SIEM
+
+* Wazuh dashboard
+* logs Windows + Linux
+
+## 💻 PROJET MOIS 8
+
+🔹 **Mini SIEM perso**
+
+* collecte logs
+* affiche alertes simples
+
+---
+
+# 🧱 MOIS 9 — Windows + Active Directory base
+
+## 🪟 Windows sécurité
+
+* logs Event Viewer
+* users / permissions
+
+## 🧠 Active Directory basics
+
+* users / groups
+* domain concept
+
+## 💻 PROJET MOIS 9
+
+🔹 **Windows log parser**
+
+* analyse logs login/logout
+
+---
+
+# 🧱 MOIS 10 — Pentest awareness (utile SOC)
+
+## 🧪 Outils
+
+* Nmap
+* enumeration
+
+## 💻 PROJET MOIS 10
+
+🔹 **Recon tool**
+
+* scan IP
+* détecte services
+
+---
+
+# 🧱 MOIS 11 — Simulation SOC réel
+
+## 🛡️ SOC workflow
+
+* alert → analyse → rapport
+
+## 💻 PROJET MOIS 11
+
+🔹 **Incident report generator**
+
+* transforme logs → rapport PDF/text
+
+---
+
+# 🧱 MOIS 12 — Portfolio + préparation emploi
+
+## 💼 CV + GitHub
+
+* projets propres
+* documentation
+
+## 🧪 Simulation entretien
+
+* cas pratiques SOC
+* analyse logs en live
+
+## 💻 PROJET FINAL
+
+🔥 **SOC Home Lab complet**
+
+* logs Linux
+* détection brute force
+* alert system
+* dashboard simple
+
+---
+
+# 🛡️ PARTIE 2 — PLAN SPÉCIAL SOC (EMPLOI RAPIDE)
+
+## 🎯 OBJECTIF
+
+Trouver un job :
+
+* SOC Analyst Junior
+* IT Security Junior
+* NOC + sécurité
+
+👉 en 6 à 12 mois possible si sérieux
+
+---
+
+# 🧱 STACK OBLIGATOIRE
+
+## 🐧 Linux
+
+Ubuntu
+
+## 🛡️ SIEM
+
+Wazuh
+
+## 🌐 Réseaux
+
+Wireshark + Nmap
+
+## 🐍 Python
+
+* logs
+* automation
+* parsing
+
+---
+
+# 🧠 COMPÉTENCES SOC À MAÎTRISER
+
+## 1. Analyse logs
+
+* SSH login failed
+* brute force detection
+
+## 2. Réseaux
+
+* IP tracking
+* ports
+* trafic suspect
+
+## 3. Alerting
+
+* comprendre incidents
+
+## 4. Investigation
+
+* trouver cause attaque
+
+---
+
+# 💻 PROJETS SOC (TRÈS IMPORTANT)
+
+Tu dois avoir :
+
+### 🔹 1. Log analyzer
+
+### 🔹 2. Network monitor
+
+### 🔹 3. Brute force detector
+
+### 🔹 4. Mini SIEM
+
+### 🔹 5. Incident report tool
+
+👉 Ces 5 projets = ton CV technique
+
+---
+
+# 📜 CERTIFICATION (SOC PATH)
+
+## 🎯 Priorité 1
+
+CompTIA Security+
+
+## 🎯 Option bonus
+
+* CCNA (réseaux)
+* TryHackMe SOC path
+
+---
+
+# 💼 COMMENT TROUVER UN JOB RAPIDEMENT
+
+## 🌍 Plateformes
+
+* LinkedIn
+* Indeed
+* Job Afrique / Afrique Francophone
+* ESN / sociétés IT
+
+---
+
+# 📄 CV (TRÈS IMPORTANT)
+
+Tu dois mettre :
+
+* Ubuntu daily use
+* Python scripts (GitHub)
+* SOC home lab
+* TryHackMe badges
+* Security+
+
+---
+
+# 🔥 STRATÉGIE RAPIDE (IMPORTANT)
+
+Si ton objectif est RAPIDE (6–9 mois) :
+
+👉 70% SOC (logs + SIEM + détection)
+👉 20% réseaux
+👉 10% pentest basics
+
+---
+
+# 💬 Résultat réaliste
+
+Si tu suis ce plan sérieusement :
+
+### 📅 6–9 mois :
+
+* stage / alternance possible
+
+### 📅 9–12 mois :
+
+* SOC junior / IT security junior
+
+---
+
+# 👉 Si tu veux aller encore plus loin
+
+Je peux te faire :
+
+🔥 un **planning quotidien (heure par heure)**
+🔥 un **SOC Home Lab complet prêt à installer**
+🔥 un **CV cybersécurité optimisé pour recruteurs**
+🔥 ou des **projets GitHub déjà structurés**
+
+Dis-moi 👍
